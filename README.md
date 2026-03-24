@@ -28,7 +28,8 @@ This project implements a Long Short-Term Memory (LSTM) neural network to predic
 - Jupyter Notebook  
 
 ## Project Structure
-lstm_stock_prediction/
+lstm_stock_prediction
+
 ├── lstm_stock_prediction.ipynb  
 ├── การวิเคราะห์ราคาหุ้นด้วยโมเดลLSTM.pdf  
 └── README.md  
